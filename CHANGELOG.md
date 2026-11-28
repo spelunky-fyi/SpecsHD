@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## [0.0.51] - 2026-11-28
+
+### Added
+
+- Seeded mode: `Rollback` option. Dying restarts the run on an earlier level
+  with the same seed, restoring that level's starting state (items, hired
+  hands, money, favor, run timer and the run flags the level was generated
+  from).
+  - `Levels Back` - how many levels to go back (0 replays the level you died
+    on)
+  - `Flagplant Mode` - never rolls back before the last level you rolled back
+    to
+  - `Display Rollback Level` - shows the rollback level on screen
+  - `Reset Saved State` - clears the saved levels
+- Seeded mode: `Force Mothership Coffin` option to place the Robot coffin on
+  the mothership
+
+### Removed
+
+- Seed search from Seeded mode (now in the toolbox)
+
 ## [0.0.50] - 2026-09-15
 
 ### Added
